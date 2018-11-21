@@ -14,7 +14,7 @@ You will be prompted with the preferences window upon first opening the app.  It
 
 ### CONTENTdm
 
-If you are using a hosted instance of CONTENTdm, plug in your info as  
+If you are using a hosted instance of CONTENTdm, plug in your info as: 
 
 serverXXXXX.contentdm.oclc.org / 443 / Yes to SSL, as shown in above screengrab.
 
