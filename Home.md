@@ -13,8 +13,10 @@ You will be prompted with the preferences window upon first opening the app.  It
 ### CONTENTdm
 
 If you are using a hosted instance of CONTENTdm, plug in your info as: 
+
 ![CDM Bridge Preferences screenshot](https://github.com/Bridge2Hyku/cdm-bridge/blob/master/docs/assets/preferences-popup.png)
-serverXXXXX.contentdm.oclc.org / 443 / Yes to SSL, as shown in above screengrab.
+
+serverXXXXX.contentdm.oclc.org / 443 / Yes to SSL
 
 with XXXXX being your contentDM hosted instance number.  If you use a local instance of CONTENTdm, confirm with admin or library IT what this info should be.  
 
