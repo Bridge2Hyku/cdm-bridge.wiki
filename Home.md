@@ -8,7 +8,7 @@ Note: Currently If you have an older version of CDMBridge your preferences and c
 
 ## Preferences 
 
-!(https://github.com/Bridge2Hyku/cdm-bridge/blob/master/docs/assets/preferences-popup.png)
+![CDM Bridge Preferences screenshot](https://github.com/Bridge2Hyku/cdm-bridge/blob/master/docs/assets/preferences-popup.png)
 
 You will be prompted with the preferences window upon first opening the app.  It is divided into two parts:
 
